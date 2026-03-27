@@ -1,0 +1,13 @@
+{
+  "default_calendar": "outlook",
+  "outlook": {
+    "reminder_minutes": 30,
+    "all_day": false
+  },
+  "google_calendar": {
+    "credentials_file": "",
+    "token_file": "",
+    "calendar_id": "primary"
+  },
+  "ics_default_open": true
+}

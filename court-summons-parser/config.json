@@ -1,0 +1,32 @@
+{
+  "default_api_provider": "siliconflow",
+  "openai": {
+    "api_key": "",
+    "model": "gpt-4o",
+    "base_url": "https://api.openai.com/v1"
+  },
+  "anthropic": {
+    "api_key": "",
+    "model": "claude-opus-4-6"
+  },
+  "siliconflow": {
+    "api_key": "",
+    "model": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  "zhipu": {
+    "api_key": "",
+    "model": "glm-4-flash"
+  },
+  "deepseek": {
+    "api_key": "",
+    "model": "deepseek-chat"
+  },
+  "qwen": {
+    "api_key": "",
+    "model": "qwen-plus"
+  },
+  "calendar": {
+    "reminder_minutes": 30,
+    "output_dir": "~/Documents/传票日程"
+  }
+}
